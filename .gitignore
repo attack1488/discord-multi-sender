@@ -1,0 +1,25 @@
+# Секреты и локальные настройки
+config.json
+.env
+*.token
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# PyInstaller
+build/
+dist/
+*.spec
+
+# Локальные файлы
+messages.txt
+gui_error.log
+
+# ОС и IDE
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

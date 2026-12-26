@@ -1,0 +1,23 @@
+{
+  "tokens": ["ВСТАВЬТЕ_ТОКЕН_АККАУНТА"],
+  "channels": [],
+  "webhooks": [],
+  "messages": [
+    "сообщение 1",
+    "сообщение 2",
+    "сообщение 3"
+  ],
+  "delay": 2.0,
+  "jitter": 0.5,
+  "proxy": null,
+  "random": true,
+  "limit": 0,
+  "auto_channels": true,
+  "auto_dm": true,
+  "dm_count": 1,
+  "dm_concurrency": 3,
+  "dm_limit": 0,
+  "guild_ids": [],
+  "user_ids": [],
+  "skip_bots": true
+}
